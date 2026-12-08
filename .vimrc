@@ -18,3 +18,5 @@ set number
 set nocompatible
 
 set nopaste
+
+set virtualedit=onemore
